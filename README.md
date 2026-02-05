@@ -15,7 +15,7 @@ Mid Level Full Stack with 5+ years of experience building scalable, high-perform
 - DevOps automation & cloud deployments
 
 ### 👯 I’m looking to collaborate on
-- Open-source backend or Vue.js projects
+- Open-source/Private backend, AI-ML related projects 
 - High-scale systems, SaaS platforms, or tooling
 - Performance optimization & real-time apps
 
@@ -24,6 +24,7 @@ Mid Level Full Stack with 5+ years of experience building scalable, high-perform
 - API design & backend architecture
 - Real-time systems, Redis queues, WebSockets
 - Flutter & cross-platform development
+- Generative AI
 
 ### 🛠 Tech Stack
 - **Backend:** Laravel, Django, Node.js
@@ -34,9 +35,6 @@ Mid Level Full Stack with 5+ years of experience building scalable, high-perform
 - **GenAI**
 
 ### 📫 How to reach me
-- GitHub: **@albus25**
-- LinkedIn: Saurabh Sali
-- Email: saurabhjerry2@gmail.com
-
+- LinkedIn: [Saurabh Sali](https://www.linkedin.com/in/saurabh-sali-25mar03jun/)
 ### ⚡ Fun fact
 I enjoy turning complex systems into clean, maintainable code 🚀
